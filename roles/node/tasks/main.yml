@@ -88,6 +88,10 @@
         secret_destination_path: "{{ node_operator_key_file_path }}"
         secret_type: json
 
+- name: Include local secrets install task
+  ansible.builtin.include_tasks: install_local_secrets.yml
+  when: use_local_secrets | default(true) | bool
+
 - name: Copy systemd service file
   ansible.builtin.template:
     src: "{{ env }}/systemd.service.j2"
