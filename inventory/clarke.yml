@@ -9,7 +9,6 @@ all:
     genlayer:
       hosts:
         ts.validator.genlayer.clarke.encapsulate.xyz:
-        95.217.4.193:
           type: validator
           network: clarke
         webdriver_host:
