@@ -127,7 +127,8 @@ backends:
         supports_image: false
 
   pearl:
-    enabled: true
+    # off on Clarke: pearl rejects our key ("invalid API key") since 29 Dec 2026, needs a new PEARLKEY
+    enabled: false
     host: https://inference.pearlresearch.ai
     provider: openai-compatible
     key: ${ENV[PEARLKEY]}
